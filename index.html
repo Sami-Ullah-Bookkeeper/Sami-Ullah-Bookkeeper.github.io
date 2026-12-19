@@ -1,105 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sami Ullah | E-commerce Bookkeeper for Shopify, Amazon & Etsy Sellers</title>
-<meta name="description" content="E-commerce bookkeeping for USA and UK Shopify, Amazon, Etsy and PayPal sellers in QuickBooks Online and Xero. Payout reconciliation, cleanup, monthly bookkeeping and clear financial reporting.">
+<meta name="description" content="E-commerce bookkeeping for USA and UK Shopify, Amazon, Etsy and PayPal sellers in QuickBooks Online and Xero. Payout reconciliation, cleanup, monthly bookkeeping and reporting.">
 <style>
-:root{--navy:#07182f;--navy2:#0b2748;--teal:#12b5a5;--gold:#f2b33d;--ink:#142033;--muted:#5b6b7f;--bg:#f5f8fb;--card:#fff;--line:#dfe8f0}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}.nav{position:sticky;top:0;z-index:10;background:rgba(7,24,47,.96);color:#fff;backdrop-filter:blur(10px)}.navin{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:20px}.brand{font-weight:850;letter-spacing:.02em}.brand span{color:var(--gold)}.links{display:flex;gap:22px;font-size:14px}.links a{text-decoration:none;opacity:.88}.links a:hover{opacity:1;color:var(--gold)}
-.hero{background:radial-gradient(circle at 85% 15%,rgba(18,181,165,.32),transparent 34%),linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:84px 0 76px}.herogrid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.04;margin:14px 0 20px}.hero h1 em{color:var(--teal);font-style:normal}.hero p{font-size:19px;color:#dbe7f3;max-width:680px}.badges{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}.badge{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 13px;font-size:14px;background:rgba(255,255,255,.06)}.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:12px;padding:14px 21px}.btn.primary{background:var(--gold);color:#231600}.btn.secondary{border:1px solid rgba(255,255,255,.45);color:#fff}.btn.teal{background:var(--teal);color:#fff}
-.dashboard{background:rgba(255,255,255,.97);color:var(--ink);border-radius:24px;padding:26px;box-shadow:0 28px 70px rgba(0,0,0,.28)}.dashhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}.dashhead b{font-size:18px}.status{color:#07856f;background:#ddf7f1;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:800}.row{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}.row span{color:var(--muted)}.total{display:flex;justify-content:space-between;align-items:center;background:var(--navy);color:#fff;border-radius:16px;padding:18px;margin-top:20px}.total strong{font-size:24px;color:var(--gold)}.note{font-size:13px;color:var(--muted);margin-top:14px}
-section{padding:76px 0}.sectionhead{max-width:760px;margin-bottom:34px}.sectionhead h2{font-size:clamp(30px,4vw,44px);line-height:1.15;margin:8px 0 12px}.sectionhead p{color:var(--muted);font-size:17px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(7,24,47,.05)}.card h3{margin:0 0 10px;font-size:20px}.card p{color:var(--muted);margin:0}.icon{width:46px;height:46px;border-radius:14px;background:#e6f7f4;color:#07856f;display:grid;place-items:center;font-weight:900;margin-bottom:18px}.dark{background:var(--navy);color:#fff}.dark .sectionhead p{color:#c8d7e6}.dark .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);box-shadow:none}.dark .card p{color:#c8d7e6}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}.num{width:38px;height:38px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font-weight:900;margin-bottom:16px}.step p{color:var(--muted)}
-.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.price{font-size:42px;font-weight:900;color:var(--navy)}.price small{font-size:15px;color:var(--muted);font-weight:600}.featured{border:2px solid var(--teal);position:relative}.tag{position:absolute;top:-14px;right:22px;background:var(--teal);color:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:850}.card ul{padding-left:20px;color:var(--muted)}
-.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:start}.profilebox{background:linear-gradient(150deg,var(--navy),#0d3a5c);color:#fff;border-radius:24px;padding:32px}.profilebox h3{font-size:30px;margin:0 0 8px}.profilebox p{color:#d6e4f0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px}.fact b{display:block;color:var(--gold);font-size:22px}.certs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}.cert{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.cert a{color:#07856f;font-weight:800;text-decoration:none}
-.contact{background:linear-gradient(135deg,#0b2748,#073f43);color:#fff;border-radius:28px;padding:44px;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}.contact h2{font-size:38px;line-height:1.15;margin:0 0 14px}.contact p{color:#d8e7f2}.contactbox{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:24px}.contactbox a{display:block;margin:12px 0;text-decoration:none;font-weight:750}.footer{background:var(--navy);color:#c8d7e6;padding:30px 0}.footerin{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.social{display:flex;gap:18px}.social a{text-decoration:none}.social a:hover{color:var(--gold)}
-@media(max-width:860px){#hire .grid{grid-template-columns:1fr!important}.links{display:none}.herogrid,.about,.contact{grid-template-columns:1fr}.grid,.pricing{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding:58px 0}section{padding:58px 0}.contact{padding:30px}}
-@media(max-width:540px){.steps,.certs,.facts{grid-template-columns:1fr}.hero h1{font-size:42px}.btn{width:100%;text-align:center}}
-</style>
-</head>
-<body>
-<header class="nav"><div class="wrap navin"><div class="brand">Sami Ullah <span>Bookkeeping Services</span></div><nav class="links"><a href="#services">Services</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#hire">Hire Me</a><a href="#contact">Contact</a></nav></div></header>
-
+:root{--teal:#073f43;--teal2:#0b5a5e;--muted:#5f7a7c;--mint:#eef7f2;--sage:#dcebe2;--cream:#f7efdd;--gold:#d9a62e;--ink:#173638;--grey:#5d6d6e;--line:#d8e4df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:inherit}.wrap{width:min(1180px,92%);margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:850;color:var(--teal2)}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;letter-spacing:.02em}.mark{width:46px;height:46px;border-radius:12px;background:var(--gold);color:#102b2d;display:grid;place-items:center;font-size:18px}.logo small{display:block;color:var(--muted);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:10px}.links{display:flex;gap:26px;font-size:15px;font-weight:650}.links a{text-decoration:none}.links a:hover{color:var(--gold)}
+.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:8px;padding:14px 22px;background:var(--teal);color:#fff;border:1px solid var(--teal)}.btn:hover{background:var(--teal2)}.btn.outline{background:#fff;color:var(--teal)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#1d2b1f}.btn.white{background:#fff;color:var(--teal);border-color:#fff}
+.socials{display:flex;gap:10px;flex-wrap:wrap}.socials a{width:44px;height:44px;border-radius:11px;background:var(--gold);display:grid;place-items:center;text-decoration:none;transition:.2s}.socials a:hover{transform:translateY(-2px);background:var(--teal)}.socials img{width:22px;height:22px}
+.hero{padding:78px 0 64px}.herogrid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}.hero h1{font-size:clamp(44px,6vw,72px);line-height:1.03;letter-spacing:-.035em;color:var(--teal);margin:16px 0 22px}.hero h1 em{color:var(--gold);font-style:normal}.hero p{font-size:19px;color:var(--grey);max-width:650px}.ctas{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 24px}.trust{font-weight:800;color:var(--teal)}.platformline{margin-top:26px}.platformline p{font-size:14px;margin:0 0 10px;color:var(--muted);font-weight:750;text-transform:uppercase;letter-spacing:.1em}
+.panel{background:var(--mint);border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:0 24px 60px rgba(7,63,67,.10)}.panel h2{margin:0 0 6px;color:var(--teal);font-size:28px}.panel>p{color:var(--grey);margin-top:0}.row{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}.row span{color:var(--grey)}.total{background:var(--teal);color:#fff;border-radius:16px;padding:18px;display:flex;justify-content:space-between;margin-top:20px}.total strong{color:#ffd66e;font-size:24px}.note{font-size:13px;color:var(--muted)}
+.markets{padding:28px 0 56px;text-align:center}.markets h2{color:var(--teal);font-size:clamp(28px,4vw,42px);margin:8px 0 22px}.marketrow{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}.market{border:1px solid var(--line);background:var(--mint);border-radius:16px;padding:16px 24px;font-weight:850;color:var(--teal)}
+section{padding:82px 0}.intro{display:grid;grid-template-columns:.55fr 1.45fr;gap:40px;margin-bottom:42px}.intro h2{font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-.03em;color:#477176;margin:0}.intro p{color:var(--grey);font-size:18px;max-width:760px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--teal);border-radius:22px;overflow:hidden}.stat{background:linear-gradient(145deg,#f4faf5,var(--sage));padding:28px;border-right:1px solid var(--line)}.stat:last-child{border-right:0}.stat b{display:block;font-size:38px;color:var(--teal);line-height:1}.stat span{color:var(--grey);font-weight:700}
+.services{background:var(--mint)}.service{padding:42px 0;border-top:1px solid #c9dcd2;display:grid;grid-template-columns:1fr .85fr;gap:48px;align-items:center}.service h3{font-size:clamp(30px,4vw,46px);line-height:1.12;color:var(--teal);margin:10px 0 14px}.service p{color:var(--grey);font-size:17px}.checks{display:flex;flex-wrap:wrap;gap:10px 20px;margin:20px 0 26px;padding:0;list-style:none;font-weight:700}.checks li:before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;border:1px solid var(--teal2);border-radius:50%;color:var(--teal2);margin-right:8px;font-size:13px}.visual{min-height:250px;border-radius:26px;background:linear-gradient(145deg,var(--teal),#0d6b66);color:#fff;padding:30px;display:flex;flex-direction:column;justify-content:flex-end}.visual.alt{background:linear-gradient(145deg,#b98518,var(--gold));color:#173638}.visual b{font-size:34px;line-height:1.15}.visual span{opacity:.88}
+.dark{background:var(--teal);color:#fff}.dark h2{text-align:center;font-size:clamp(36px,5vw,56px);line-height:1.1;margin:10px auto 42px;max-width:850px}.dark .eyebrow{text-align:center;color:#ffd66e}.why{display:grid;grid-template-columns:1fr 1fr;border-radius:22px;overflow:hidden}.why article{background:#fff;color:var(--ink);padding:34px;border:1px solid #102b2d}.why b{font-size:38px;color:var(--teal)}.why h3{font-size:24px;margin:0 0 10px;color:var(--teal)}.why p{color:var(--grey)}
+.processgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:54px;align-items:start}.steps{display:grid;grid-template-columns:1fr 1fr;gap:18px}.step{border:1px solid #9fc4ba;border-radius:20px;padding:28px;text-align:center;background:#fff}.step:nth-child(even){transform:translateY(28px)}.step small{letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:850}.step h3{color:var(--teal);font-size:23px}.step p{color:var(--grey)}
+.about{background:var(--teal);color:#fff}.aboutgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}.about h2{font-size:clamp(40px,5vw,62px);line-height:1.05;margin:12px 0}.about h2 em{color:var(--gold);font-style:normal}.about p{color:#d5e7e4;font-size:17px}.about ul{padding-left:20px;color:#e7f2ef}.profilecard{background:#fff;color:var(--ink);border-radius:28px;padding:34px}.profilecard h3{font-size:32px;color:var(--teal);margin:0}.cert{border-top:1px solid var(--line);padding:18px 0}.cert a{color:var(--teal2);font-weight:850;text-decoration:none}
+.software{text-align:center}.logos{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:30px}.logos span{border:1px solid var(--line);border-radius:999px;padding:13px 22px;font-weight:850;color:var(--teal);background:#fff}
+.pricing{background:var(--mint)}.plans{display:grid;gap:22px}.plan{border-radius:28px;padding:38px;display:grid;grid-template-columns:1fr .7fr;gap:40px;align-items:center}.plan.cream{background:var(--cream)}.plan.teal{background:#477176;color:#fff}.plan.goldbg{background:var(--gold)}.plan h3{font-size:38px;margin:6px 0}.price{font-size:58px;font-weight:900;line-height:1}.price small{font-size:16px}.plan ul{list-style:none;padding:0}.plan li{margin:10px 0}.plan li:before{content:"●";color:var(--gold);font-size:10px;margin-right:10px}.plan.teal li:before{color:#ffd66e}.plan.goldbg li:before{color:var(--teal)}
+.faq details{border-top:1px solid var(--line);padding:22px 0}.faq summary{cursor:pointer;font-weight:850;color:var(--teal);font-size:19px}.faq p{color:var(--grey);max-width:850px}
+.hiregrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.hire{border:1px solid var(--line);border-radius:26px;padding:34px;background:#fff}.hire img{width:42px;height:42px}.hire h3{font-size:30px;color:var(--teal);margin:14px 0 8px}.hire p{color:var(--grey)}
+.final{text-align:center;padding:90px 0}.final h2{font-size:clamp(40px,6vw,68px);line-height:1.05;color:var(--teal);max-width:900px;margin:14px auto}.final p{color:var(--grey);font-size:18px;max-width:720px;margin:0 auto 30px}.final .ctas{justify-content:center}
+footer{border-top:1px solid var(--line);padding:58px 0 28px;background:#fff}.footgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:38px}.footgrid h3{color:var(--teal);margin-top:0}.footgrid a{display:block;text-decoration:none;color:var(--grey);margin:9px 0}.footgrid a:hover{color:var(--gold)}.footgrid p{color:var(--grey)}.copyright{border-top:1px solid var(--line);margin-top:42px;padding-top:22px;color:var(--grey);font-size:14px}
+@media(max-width:900px){.links{display:none}.herogrid,.intro,.service,.processgrid,.aboutgrid,.plan{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.why,.hiregrid{grid-template-columns:1fr}.footgrid{grid-template-columns:1fr 1fr}.step:nth-child(even){transform:none}section{padding:62px 0}}
+@media(max-width:560px){.nav .btn{padding:11px 14px}.logo span{display:none}.stats,.steps,.footgrid{grid-template-columns:1fr}.hero{padding-top:48px}.btn{width:100%;text-align:center}.nav .btn{width:auto}.socials a{width:42px;height:42px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#"><span class="mark">SU</span><span>Sami Ullah<small>Bookkeeping Services</small></span></a>
+<nav class="links"><a href="#services">Services</a><a href="#why">Why Me</a><a href="#process">Process</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#hire">Hire Me</a></nav>
+<a class="btn" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20I%20need%20help%20with%20my%20bookkeeping.">Book a Consultation</a></div></header>
 <main>
 <section class="hero"><div class="wrap herogrid"><div>
 <div class="eyebrow">E-commerce Bookkeeper · USA & UK</div>
-<h1>Your payout is not your <em>profit.</em></h1>
+<h1>Bookkeeping for e-commerce & growing businesses in the <em>US & UK</em></h1>
 <p>I help Shopify, Amazon, Etsy and PayPal sellers keep reconciled books in QuickBooks Online and Xero, so sales, fees, refunds, taxes collected and bank deposits finally make sense.</p>
-<div class="badges"><span class="badge">Shopify</span><span class="badge">Amazon</span><span class="badge">Etsy</span><span class="badge">PayPal</span><span class="badge">QuickBooks Online</span><span class="badge">Xero</span></div>
-<div class="cta"><a class="btn primary" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20I%20need%20help%20with%20my%20e-commerce%20bookkeeping.">Message on WhatsApp</a><a class="btn secondary" href="#services">View Services</a></div>
-</div>
-<div class="dashboard" aria-label="Illustrative payout reconciliation summary">
-<div class="dashhead"><b>Payout Reconciliation</b><span class="status">MATCHED</span></div>
-<div class="row"><span>Product sales</span><b>$12,480</b></div>
-<div class="row"><span>Shipping income</span><b>$640</b></div>
-<div class="row"><span>Refunds</span><b>−$390</b></div>
-<div class="row"><span>Marketplace & payment fees</span><b>−$1,860</b></div>
-<div class="row"><span>Taxes collected</span><b>$720</b></div>
-<div class="total"><span>Bank deposit reconciled</span><strong>$11,590</strong></div>
-<p class="note">Illustrative sample only. Your reports are prepared from your own records and reviewed for open items.</p>
-</div></div></section>
-
-<section id="services"><div class="wrap">
-<div class="sectionhead"><div class="eyebrow">What I Do</div><h2>Bookkeeping built for online sellers</h2><p>Clear monthly records without recording the full marketplace deposit as sales.</p></div>
-<div class="grid">
-<article class="card"><div class="icon">EC</div><h3>E-commerce Bookkeeping</h3><p>Monthly bookkeeping for Shopify, Amazon, Etsy and PayPal businesses in QuickBooks Online and Xero.</p></article>
-<article class="card"><div class="icon">PR</div><h3>Payout Reconciliation</h3><p>Separate sales, shipping, discounts, refunds, fees, reserves and taxes collected, then reconcile the payout to your bank.</p></article>
-<article class="card"><div class="icon">CU</div><h3>Cleanup & Catch-Up</h3><p>Review delayed or messy books, reconcile accounts and bring your records back to a clear monthly position.</p></article>
-<article class="card"><div class="icon">BK</div><h3>Bank & Card Reconciliation</h3><p>Match bank and credit-card transactions, identify duplicates or missing items and keep open items clearly listed.</p></article>
-<article class="card"><div class="icon">FR</div><h3>Monthly Financial Reporting</h3><p>Profit & Loss, Balance Sheet and clear monthly summaries to support better business decisions.</p></article>
-<article class="card"><div class="icon">VAT</div><h3>UK VAT Support Through Xero</h3><p>UK VAT return preparation and submission support through Xero, within confirmed scope and client authorisation.</p></article>
-
-<article class="card"><div class="icon">RB</div><h3>Rental Business Bookkeeping</h3><p>Organised records, reconciliation and clear financial reporting for rental businesses.</p></article>
-<article class="card"><div class="icon">CB</div><h3>Construction Bookkeeping</h3><p>Complete bookkeeping support with organised records, reconciliation and monthly reporting for construction businesses.</p></article>
-<article class="card"><div class="icon">TR</div><h3>Tax-Ready Records</h3><p>Clean, reconciled records prepared so your accountant can review your books with fewer missing items.</p></article>
-</div>
+<div class="ctas"><a class="btn" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20my%20platform%20is%20____%2C%20my%20software%20is%20____%2C%20and%20my%20books%20are%20____.">Start on WhatsApp</a><a class="btn outline" href="#services">View Services</a></div>
+<p class="trust">Your payout is not your profit. I reconcile the difference.</p>
+<div class="platformline"><p>Connect with me</p><div class="socials">
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/sami-ullah-bookkeeper-xero-quickbooks/" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/linkedin/073f43" alt="LinkedIn"></a>
+<a aria-label="Instagram" href="https://www.instagram.com/bookkeeper.xero.quickbooks/" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/instagram/073f43" alt="Instagram"></a>
+<a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597145985871" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/facebook/073f43" alt="Facebook"></a>
+<a aria-label="WhatsApp" href="https://wa.me/923247934392" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/whatsapp/073f43" alt="WhatsApp"></a>
+<a aria-label="Upwork" href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/upwork/073f43" alt="Upwork"></a>
+<a aria-label="Fiverr" href="https://www.fiverr.com/users/samiseo718/" target="_blank" rel="noopener"><img src="https://cdn.simpleicons.org/fiverr/073f43" alt="Fiverr"></a>
+</div></div></div>
+<div class="panel"><div class="eyebrow">Payout Reconciliation</div><h2>See where the money went</h2><p>Illustrative sample of how a marketplace payout is separated before it is matched to the bank.</p>
+<div class="row"><span>Product sales</span><b>$12,480</b></div><div class="row"><span>Shipping income</span><b>$640</b></div><div class="row"><span>Refunds</span><b>−$390</b></div><div class="row"><span>Marketplace & payment fees</span><b>−$1,860</b></div><div class="row"><span>Taxes collected</span><b>$720</b></div>
+<div class="total"><span>Bank deposit reconciled</span><strong>$11,590</strong></div><p class="note">Sample only. Your reports are prepared from your own records, with open items clearly listed.</p></div>
 </div></section>
 
-<section class="dark" id="process"><div class="wrap">
-<div class="sectionhead"><div class="eyebrow">How It Works</div><h2>A clear remote process</h2><p>No bank password is needed. Work is completed inside your accounting software with open items clearly reported.</p></div>
+<div class="wrap markets"><div class="eyebrow">Markets Served</div><h2>Serving sellers in the USA & UK, with Canada welcome</h2><div class="marketrow"><span class="market">🇺🇸 United States</span><span class="market">🇬🇧 United Kingdom</span><span class="market">🇨🇦 Canada</span><span class="market">Shopify</span><span class="market">Amazon</span><span class="market">Etsy</span><span class="market">PayPal</span></div></div>
+
+<div class="wrap"><div class="stats">
+<div class="stat"><b>1.5+ years</b><span>Bookkeeping experience at SNS Accountancy</span></div>
+<div class="stat"><b>2</b><span>Intuit certifications with Credly verification</span></div>
+<div class="stat"><b>QBO & Xero</b><span>Main accounting platforms</span></div>
+<div class="stat"><b>USA & UK</b><span>Main client markets, Canada secondary</span></div>
+</div></div>
+
+<section class="services" id="services"><div class="wrap">
+<div class="intro"><div class="eyebrow">Our Services</div><div><h2>Complete bookkeeping services for e-commerce and growing businesses</h2><p>Choose the support you need, or message me about a tailored monthly arrangement based on your platform, software and bookkeeping condition.</p></div></div>
+
+<article class="service"><div><div class="eyebrow">Service #1</div><h3>E-commerce Bookkeeping</h3><p>Monthly bookkeeping for Shopify, Amazon, Etsy and PayPal businesses, organised inside QuickBooks Online or Xero.</p><ul class="checks"><li>Shopify bookkeeping</li><li>Amazon seller records</li><li>Etsy & PayPal reconciliation</li><li>Monthly reporting</li></ul><a class="btn" href="https://wa.me/923247934392">Ask About Fit</a></div><div class="visual"><span>Marketplace deposits separated clearly</span><b>Sales ≠ Payout ≠ Profit</b></div></article>
+
+<article class="service"><div><div class="eyebrow">Service #2</div><h3>Payout Reconciliation</h3><p>Separate product sales, shipping, discounts, refunds, fees, reserves and taxes collected, then reconcile the final payout to your bank.</p><ul class="checks"><li>Fee breakdown</li><li>Refund tracking</li><li>Taxes collected separated</li><li>Bank deposit matched</li></ul><a class="btn outline" href="#pricing">View Pricing</a></div><div class="visual alt"><span>Every part of the payout explained</span><b>Reconciled to the bank</b></div></article>
+
+<article class="service"><div><div class="eyebrow">Service #3</div><h3>Cleanup & Catch-Up Bookkeeping</h3><p>Review delayed or messy books, reconcile accounts and bring your records back to a clear monthly position.</p><ul class="checks"><li>Health-check enquiry</li><li>Backlog review</li><li>Duplicate checks</li><li>Open items listed</li></ul><a class="btn" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20my%20books%20are%20behind%20and%20I%20need%20cleanup%20help.">Request Cleanup Review</a></div><div class="visual"><span>Start with reconciliation, not guesswork</span><b>Books brought back in order</b></div></article>
+
+<article class="service"><div><div class="eyebrow">Service #4</div><h3>Monthly Bookkeeping & Reporting</h3><p>Bank and credit-card reconciliation with clear Profit & Loss and Balance Sheet reporting for better decisions.</p><ul class="checks"><li>Bank reconciliation</li><li>Credit-card reconciliation</li><li>Profit & Loss</li><li>Balance Sheet</li></ul><a class="btn outline" href="#process">How It Works</a></div><div class="visual alt"><span>Clear monthly position</span><b>Reports you can understand</b></div></article>
+
+<article class="service"><div><div class="eyebrow">Service #5</div><h3>UK VAT Support Through Xero</h3><p>UK VAT return preparation and submission support through Xero, within confirmed scope and client authorisation.</p><ul class="checks"><li>Xero records reviewed</li><li>VAT figures prepared</li><li>Submission support</li><li>Scope confirmed first</li></ul><a class="btn" href="mailto:sami.bookkeeping.services@gmail.com">Email Enquiry</a></div><div class="visual"><span>UK-focused support</span><b>VAT through Xero</b></div></article>
+
+<article class="service"><div><div class="eyebrow">Service #6</div><h3>Rental & Construction Bookkeeping</h3><p>Complete bookkeeping for rental and construction businesses, with organised records, reconciliation and clear financial reporting.</p><ul class="checks"><li>Rental bookkeeping</li><li>Construction bookkeeping</li><li>Monthly reconciliation</li><li>Financial reporting</li></ul><a class="btn outline" href="https://wa.me/923247934392">Discuss Your Business</a></div><div class="visual alt"><span>Secondary specialist niches</span><b>Rental · Construction</b></div></article>
+</div></section>
+
+<section class="dark" id="why"><div class="wrap"><div class="eyebrow">Why Sami Ullah Bookkeeping Services</div><h2>More than bookkeeping — clear records for better decisions</h2>
+<div class="why">
+<article><b>Reconciled</b><h3>Accuracy Through Reconciliation</h3><p>Marketplace payouts, bank accounts and credit cards are matched carefully, with differences investigated instead of hidden.</p></article>
+<article><h3>Clear Commercial Insight</h3><p>Monthly reports separate sales, fees, refunds and taxes collected so you can see what is really happening.</p></article>
+<article><h3>Responsive Remote Support</h3><p>Work is completed inside your cloud accounting software, with open items clearly communicated.</p></article>
+<article><b>Flexible</b><h3>Scope Confirmed First</h3><p>Starting packages are simple, and final scope is agreed before work begins. Payroll is not offered.</p></article>
+</div></div></section>
+
+<section id="process"><div class="wrap processgrid"><div><div class="eyebrow">How It Works</div><h2 style="font-size:clamp(36px,5vw,56px);line-height:1.08;color:#477176;margin:12px 0">A simple remote process designed around your business</h2><p style="color:var(--grey);font-size:18px">No bank password is needed. We agree the scope, work inside QuickBooks Online or Xero, and report open items clearly.</p><a class="btn" href="https://wa.me/923247934392">Take the First Step</a></div>
 <div class="steps">
-<div class="step"><div class="num">1</div><h3>Share your setup</h3><p>Tell me your platform, country, software and whether your books are current or behind.</p></div>
-<div class="step"><div class="num">2</div><h3>Health-check enquiry</h3><p>We discuss fit and the limited scope of a free health check before any cleanup quote.</p></div>
-<div class="step"><div class="num">3</div><h3>Reconcile & organise</h3><p>Accounts and payouts are reviewed, transactions are categorised and differences are investigated.</p></div>
-<div class="step"><div class="num">4</div><h3>Monthly reporting</h3><p>You receive clear reports and a list of anything still needing your attention.</p></div>
+<div class="step"><small>Step 01</small><h3>Initial Consultation</h3><p>Share your platform, country, software and whether your books are current or behind.</p></div>
+<div class="step"><small>Step 02</small><h3>Scope & Health Check</h3><p>We discuss fit and the limited scope of a free health-check enquiry.</p></div>
+<div class="step"><small>Step 03</small><h3>Reconcile & Organise</h3><p>Accounts and payouts are reviewed, transactions categorised and differences investigated.</p></div>
+<div class="step"><small>Step 04</small><h3>Monthly Reporting</h3><p>You receive clear reports and a list of anything still needing attention.</p></div>
 </div></div></section>
 
-<section id="pricing"><div class="wrap">
-<div class="sectionhead"><div class="eyebrow">Launch Pricing</div><h2>Simple starting points</h2><p>Final pricing depends on transaction volume, number of channels/accounts, bookkeeping condition and confirmed scope.</p></div>
-<div class="pricing">
-<article class="card"><h3>Starter</h3><div class="price">From $50<small>/month</small></div><p>For smaller sellers who need organised monthly bookkeeping and reconciliation.</p><ul><li>Scope confirmed before starting</li><li>QuickBooks Online or Xero</li><li>Monthly reporting</li></ul></article>
-<article class="card featured"><span class="tag">POPULAR START</span><h3>Growth</h3><div class="price">From $99<small>/month</small></div><p>For growing sellers with more transactions or more reconciliation work.</p><ul><li>Scope confirmed before starting</li><li>Payout and account reconciliation</li><li>Monthly reporting and open items</li></ul></article>
-<article class="card"><h3>Cleanup</h3><div class="price">Quoted</div><p>For books that are behind or need review before monthly bookkeeping can begin.</p><ul><li>Free health-check enquiry</li><li>Cleanup scope reviewed first</li><li>Quote before work begins</li></ul></article>
-</div>
-<p class="note">Payroll is not offered. Tax services are limited to UK VAT support through Xero within confirmed scope and client authorisation.</p>
+<section class="about" id="about"><div class="wrap aboutgrid"><div>
+<div class="eyebrow" style="color:#ffd66e">About Sami</div><h2>Sami Ullah, <em>E-commerce Bookkeeper</em></h2>
+<p>Based in Lahore, Pakistan, I work remotely with USA and UK businesses. Canada enquiries are welcome where the scope fits. I previously worked on-site at SNS Accountancy for 1.5 years and now provide remote services through Sami Ullah Bookkeeping Services.</p>
+<ul><li>Shopify, Amazon, Etsy and PayPal bookkeeping</li><li>Payout, bank and credit-card reconciliation</li><li>Cleanup, catch-up and monthly reporting</li><li>Rental and construction bookkeeping</li><li>UK VAT support through Xero within confirmed scope</li></ul>
+<div class="socials" style="margin-top:28px">
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/sami-ullah-bookkeeper-xero-quickbooks/"><img src="https://cdn.simpleicons.org/linkedin/073f43" alt="LinkedIn"></a>
+<a aria-label="Instagram" href="https://www.instagram.com/bookkeeper.xero.quickbooks/"><img src="https://cdn.simpleicons.org/instagram/073f43" alt="Instagram"></a>
+<a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597145985871"><img src="https://cdn.simpleicons.org/facebook/073f43" alt="Facebook"></a>
+<a aria-label="WhatsApp" href="https://wa.me/923247934392"><img src="https://cdn.simpleicons.org/whatsapp/073f43" alt="WhatsApp"></a>
+<a aria-label="Upwork" href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8"><img src="https://cdn.simpleicons.org/upwork/073f43" alt="Upwork"></a>
+<a aria-label="Fiverr" href="https://www.fiverr.com/users/samiseo718/"><img src="https://cdn.simpleicons.org/fiverr/073f43" alt="Fiverr"></a>
+</div></div>
+<div class="profilecard"><div class="eyebrow">Credentials</div><h3>Verified Intuit Certifications</h3>
+<div class="cert"><b>Intuit Bookkeeping Certification</b><p>Issued by Intuit.</p><a href="https://www.credly.com/badges/761737ea-3780-4376-80a6-6870eb36fd60/public_url" target="_blank" rel="noopener">Verify on Credly →</a></div>
+<div class="cert"><b>Intuit QuickBooks Certification Level 1</b><p>Issued by Intuit.</p><a href="https://www.credly.com/badges/1c43f9cf-c5c8-45ac-97db-8b454b9c68bc/public_url" target="_blank" rel="noopener">Verify on Credly →</a></div>
+<p class="note">Experience: 1.5+ years at SNS Accountancy · Lahore, Pakistan · Remote service</p></div>
 </div></section>
 
-<section id="about"><div class="wrap about">
-<div class="profilebox"><div class="eyebrow">About Sami</div><h3>Sami Ullah</h3><p>E-commerce Bookkeeper based in Lahore, Pakistan, working remotely with USA and UK businesses. Canada enquiries are welcome where the scope fits.</p>
-<div class="facts"><div class="fact"><b>1.5+ years</b><span>Bookkeeping experience at SNS Accountancy</span></div><div class="fact"><b>USA & UK</b><span>Main client markets</span></div><div class="fact"><b>QBO & Xero</b><span>Main accounting platforms</span></div><div class="fact"><b>Remote</b><span>Cloud-based bookkeeping support</span></div></div></div>
-<div>
-<div class="sectionhead"><div class="eyebrow">Experience & Credentials</div><h2>Professional, careful and clear</h2><p>I previously worked on-site at SNS Accountancy for 1.5 years and now provide remote bookkeeping services through Sami Ullah Bookkeeping Services. My focus is reconciled records, clear reporting and honest communication about scope and open items.</p></div>
-<div class="certs">
-<article class="cert"><h3>Intuit Bookkeeping Certification</h3><p>Issued by Intuit.</p><a href="https://www.credly.com/badges/761737ea-3780-4376-80a6-6870eb36fd60/public_url" target="_blank" rel="noopener">Verify on Credly →</a></article>
-<article class="cert"><h3>Intuit QuickBooks Certification Level 1</h3><p>Issued by Intuit.</p><a href="https://www.credly.com/badges/1c43f9cf-c5c8-45ac-97db-8b454b9c68bc/public_url" target="_blank" rel="noopener">Verify on Credly →</a></article>
-</div>
+<section class="software"><div class="wrap"><div class="eyebrow">Tools & Platforms</div><h2 style="font-size:clamp(34px,5vw,52px);color:var(--teal);margin:10px 0">Software and platforms I work with</h2>
+<div class="logos"><span>QuickBooks Online</span><span>Xero</span><span>Wave</span><span>Microsoft Excel</span><span>Shopify</span><span>Amazon</span><span>Etsy</span><span>PayPal</span></div></div></section>
+
+<section class="pricing" id="pricing"><div class="wrap">
+<div class="intro"><div class="eyebrow">Bookkeeping Packages</div><div><h2>Flexible packages for every stage of growth</h2><p>Launch pricing starts simple. Final pricing depends on transaction volume, channels/accounts, bookkeeping condition and confirmed scope.</p></div></div>
+<div class="plans">
+<article class="plan cream"><div><div class="eyebrow">Plan 01</div><h3>Starter Bookkeeping</h3><div class="price">From $50<small>/month</small></div><p>For smaller sellers who need organised monthly bookkeeping and reconciliation.</p><a class="btn" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20I%20am%20interested%20in%20Starter%20bookkeeping.">Start With Starter</a></div><ul><li>Scope confirmed before starting</li><li>QuickBooks Online or Xero</li><li>Monthly reconciliation</li><li>Monthly reporting</li></ul></article>
+<article class="plan teal"><div><div class="eyebrow" style="color:#ffd66e">Plan 02 · Popular Start</div><h3>Growth Bookkeeping</h3><div class="price">From $99<small>/month</small></div><p>For growing sellers with more transactions or more reconciliation work.</p><a class="btn white" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20I%20am%20interested%20in%20Growth%20bookkeeping.">Start With Growth</a></div><ul><li>Scope confirmed before starting</li><li>Payout and account reconciliation</li><li>Monthly reporting</li><li>Open items clearly listed</li></ul></article>
+<article class="plan goldbg"><div><div class="eyebrow">Plan 03</div><h3>Cleanup & Catch-Up</h3><div class="price">Quoted</div><p>For books that are behind or need review before monthly bookkeeping can begin.</p><a class="btn" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20I%20need%20a%20cleanup%20review.">Request Cleanup Quote</a></div><ul><li>Free health-check enquiry</li><li>Cleanup scope reviewed first</li><li>Quote before work begins</li><li>Tax-ready records</li></ul></article>
+</div><p class="note">Payroll is not offered. Tax services are limited to UK VAT support through Xero within confirmed scope and client authorisation.</p>
+</div></section>
+
+<section class="faq"><div class="wrap"><div class="intro"><div class="eyebrow">FAQs</div><div><h2>Frequently asked questions</h2><p>Still unsure? Message me with your platform, software and bookkeeping status.</p></div></div>
+<details open><summary>Do you need my bank password?</summary><p>No. Work is completed inside QuickBooks Online or Xero using appropriate accountant access and records you provide.</p></details>
+<details><summary>Which sellers do you help?</summary><p>My main focus is USA and UK Shopify, Amazon, Etsy and PayPal sellers. Canada enquiries are welcome where the scope fits.</p></details>
+<details><summary>Can you clean up books that are behind?</summary><p>Yes. Cleanup begins with a health-check enquiry so the condition, scope and quote can be confirmed before work starts.</p></details>
+<details><summary>Do you provide payroll or general tax filing?</summary><p>No payroll is offered. Tax support is limited to UK VAT preparation and submission support through Xero within confirmed scope and client authorisation.</p></details>
+<details><summary>Can I hire you through Upwork or Fiverr?</summary><p>Yes. My Upwork and Fiverr profiles are linked below, or you can contact me directly on WhatsApp or email.</p></details>
+</div></section>
+
+<section id="hire" style="background:var(--mint)"><div class="wrap"><div class="intro"><div class="eyebrow">Find Me Online</div><div><h2>Hire me on Upwork or Fiverr</h2><p>Prefer to start through a freelance platform? View my profiles there, or message me directly.</p></div></div>
+<div class="hiregrid">
+<article class="hire"><img src="https://cdn.simpleicons.org/upwork/14a800" alt="Upwork logo"><h3>Upwork Profile</h3><p>Send a project enquiry through my Upwork freelancer profile.</p><a class="btn" href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8" target="_blank" rel="noopener">View Upwork Profile</a></article>
+<article class="hire"><img src="https://cdn.simpleicons.org/fiverr/1dbf73" alt="Fiverr logo"><h3>Fiverr Profile</h3><p>Contact me through my Fiverr profile for bookkeeping support.</p><a class="btn" href="https://www.fiverr.com/users/samiseo718/" target="_blank" rel="noopener">View Fiverr Profile</a></article>
 </div></div></section>
 
-<section id="hire"><div class="wrap">
-<div class="sectionhead"><div class="eyebrow">Find Me Online</div><h2>Hire me on Upwork or Fiverr</h2><p>Prefer to start through a freelance platform? You can view my profiles and contact me there, or message me directly on WhatsApp.</p></div>
-<div class="grid" style="grid-template-columns:repeat(2,1fr)">
-<article class="card"><div class="icon">UP</div><h3>Upwork Profile</h3><p>View my Upwork freelancer profile and send a project enquiry through Upwork.</p><p style="margin-top:18px"><a class="btn teal" href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8" target="_blank" rel="noopener">View Upwork Profile</a></p></article>
-<article class="card"><div class="icon">FV</div><h3>Fiverr Profile</h3><p>View my Fiverr profile and contact me through Fiverr for bookkeeping support.</p><p style="margin-top:18px"><a class="btn teal" href="https://www.fiverr.com/users/samiseo718/" target="_blank" rel="noopener">View Fiverr Profile</a></p></article>
-</div></div></section>
-
-<section id="contact"><div class="wrap"><div class="contact">
-<div><div class="eyebrow">Start With A Message</div><h2>Are your payouts matching your bank?</h2><p>Send your platform, country, accounting software and whether your books are current or behind. I will reply about fit and the next step.</p><div class="cta"><a class="btn primary" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20my%20platform%20is%20____%2C%20my%20software%20is%20____%2C%20and%20my%20books%20are%20____.">Start on WhatsApp</a><a class="btn secondary" href="mailto:sami.bookkeeping.services@gmail.com">Send Email</a></div></div>
-<div class="contactbox"><b>Contact Details</b><a href="mailto:sami.bookkeeping.services@gmail.com">sami.bookkeeping.services@gmail.com</a><a href="https://wa.me/923247934392">WhatsApp: +92 324 7934392</a><a href="https://www.linkedin.com/in/sami-ullah-bookkeeper-xero-quickbooks/" target="_blank" rel="noopener">LinkedIn Profile</a><a href="https://www.instagram.com/bookkeeper.xero.quickbooks/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597145985871" target="_blank" rel="noopener">Facebook Page</a><a href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8" target="_blank" rel="noopener">Upwork Profile</a><a href="https://www.fiverr.com/users/samiseo718/" target="_blank" rel="noopener">Fiverr Profile</a><p>Lahore, Pakistan · Remote service</p></div>
+<section class="final" id="contact"><div class="wrap"><div class="eyebrow">Speak With Sami</div><h2>Ready to get your e-commerce books reconciled?</h2><p>Send your platform, country, accounting software and whether your books are current or behind. I will reply about fit and the next step.</p>
+<div class="ctas"><a class="btn" href="https://wa.me/923247934392?text=Hi%20Sami%2C%20my%20platform%20is%20____%2C%20my%20software%20is%20____%2C%20and%20my%20books%20are%20____.">Message on WhatsApp</a><a class="btn outline" href="mailto:sami.bookkeeping.services@gmail.com">Send Email</a></div>
+<div class="socials" style="justify-content:center;margin-top:28px">
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/sami-ullah-bookkeeper-xero-quickbooks/"><img src="https://cdn.simpleicons.org/linkedin/073f43" alt="LinkedIn"></a>
+<a aria-label="Instagram" href="https://www.instagram.com/bookkeeper.xero.quickbooks/"><img src="https://cdn.simpleicons.org/instagram/073f43" alt="Instagram"></a>
+<a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597145985871"><img src="https://cdn.simpleicons.org/facebook/073f43" alt="Facebook"></a>
+<a aria-label="WhatsApp" href="https://wa.me/923247934392"><img src="https://cdn.simpleicons.org/whatsapp/073f43" alt="WhatsApp"></a>
+<a aria-label="Upwork" href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8"><img src="https://cdn.simpleicons.org/upwork/073f43" alt="Upwork"></a>
+<a aria-label="Fiverr" href="https://www.fiverr.com/users/samiseo718/"><img src="https://cdn.simpleicons.org/fiverr/073f43" alt="Fiverr"></a>
 </div></div></section>
 </main>
 
-<footer class="footer"><div class="wrap footerin"><div>© 2026 Sami Ullah Bookkeeping Services</div><div class="social"><a href="https://www.linkedin.com/in/sami-ullah-bookkeeper-xero-quickbooks/">LinkedIn</a><a href="https://www.instagram.com/bookkeeper.xero.quickbooks/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597145985871">Facebook</a><a href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8">Upwork</a><a href="https://www.fiverr.com/users/samiseo718/">Fiverr</a></div></div></footer>
-</body>
-</html>
+<footer><div class="wrap"><div class="footgrid">
+<div><a class="logo" href="#"><span class="mark">SU</span><span>Sami Ullah<small>Bookkeeping Services</small></span></a><p>E-commerce bookkeeping for USA and UK Shopify, Amazon, Etsy and PayPal sellers in QuickBooks Online and Xero.</p>
+<div class="socials">
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/sami-ullah-bookkeeper-xero-quickbooks/"><img src="https://cdn.simpleicons.org/linkedin/073f43" alt="LinkedIn"></a>
+<a aria-label="Instagram" href="https://www.instagram.com/bookkeeper.xero.quickbooks/"><img src="https://cdn.simpleicons.org/instagram/073f43" alt="Instagram"></a>
+<a aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597145985871"><img src="https://cdn.simpleicons.org/facebook/073f43" alt="Facebook"></a>
+<a aria-label="WhatsApp" href="https://wa.me/923247934392"><img src="https://cdn.simpleicons.org/whatsapp/073f43" alt="WhatsApp"></a>
+<a aria-label="Upwork" href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8"><img src="https://cdn.simpleicons.org/upwork/073f43" alt="Upwork"></a>
+<a aria-label="Fiverr" href="https://www.fiverr.com/users/samiseo718/"><img src="https://cdn.simpleicons.org/fiverr/073f43" alt="Fiverr"></a>
+</div></div>
+<div><h3>Contact</h3><p>Lahore, Pakistan<br>Remote service</p><a href="https://wa.me/923247934392">WhatsApp: +92 324 7934392</a><a href="mailto:sami.bookkeeping.services@gmail.com">sami.bookkeeping.services@gmail.com</a></div>
+<div><h3>Services</h3><a href="#services">E-commerce Bookkeeping</a><a href="#services">Payout Reconciliation</a><a href="#services">Cleanup & Catch-Up</a><a href="#services">Rental & Construction</a><a href="#pricing">Pricing</a></div>
+<div><h3>Profiles</h3><a href="https://www.linkedin.com/in/sami-ullah-bookkeeper-xero-quickbooks/">LinkedIn</a><a href="https://www.instagram.com/bookkeeper.xero.quickbooks/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597145985871">Facebook</a><a href="https://www.upwork.com/freelancers/~01b168f9b3f4fbe1d8">Upwork</a><a href="https://www.fiverr.com/users/samiseo718/">Fiverr</a></div>
+</div><div class="copyright">© 2026 Sami Ullah Bookkeeping Services · E-commerce Bookkeeper for USA & UK sellers</div></div></footer>
+</body></html>
